@@ -1,0 +1,72 @@
+name: sellappp
+description: "EasyPOS - Point of Sale App for any store"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  sentry_flutter: ^9.15.0
+  flutter:
+    sdk: flutter
+
+  # Local storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.2.2
+
+  # State management
+  provider: ^6.1.2
+
+  # Utilities
+  uuid: ^4.3.3
+  intl: ^0.19.0
+  google_fonts: ^6.2.1
+  fl_chart: ^0.69.0
+  flutter_slidable: ^3.1.1
+  image_picker: ^1.1.2
+  google_mobile_ads: ^5.1.0
+  excel: ^2.1.0
+  pdf: ^3.11.1
+  printing: ^5.14.2
+  path_provider: ^2.1.4
+  open_filex: ^4.6.0
+  file_picker: ^10.3.2
+  share_plus: ^10.0.2
+
+  cupertino_icons: ^1.0.8
+  mobile_scanner: ^7.2.0
+  print_bluetooth_thermal: ^1.1.9
+  esc_pos_utils_plus: ^2.0.4
+  permission_handler: ^12.0.1
+
+dev_dependencies:
+  sentry_dart_plugin: ^3.2.1
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.9
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/easypos.jpg"
+  adaptive_icon_background: "#08101a"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/fonts/
+
+sentry:
+  upload_debug_symbols: true
+  upload_source_maps: true
+  project: flutter
+  org: khonsengchang
